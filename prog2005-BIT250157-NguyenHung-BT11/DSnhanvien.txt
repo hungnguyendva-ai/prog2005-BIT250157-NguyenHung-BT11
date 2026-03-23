@@ -1,0 +1,4 @@
+nv01;Tuấn;18
+nv02;Hồng;45
+nv03;An;22
+nv04;Mai;23
